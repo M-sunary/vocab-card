@@ -1,0 +1,16 @@
+{
+  "api_keys": {
+    "anthropic": "sk-wt9S2EjbHBdChRcw1ozqd9E6uONHPVmuWlciHwkkD7sYOAZ8",
+    "deepseek": "sk-311818120095488db3bfb529d0a24c21",
+    "moonshot": "sk-IUGg2ZR4LlcSjb9ALGbHBA87DtEwmGCwPgd7WJh2pcEJlEYw",
+    "siliconflow": "sk-laeqeikgavsqiusyvohoadpylaydvsgkaiuwkxfcmvhuskni"
+  },
+  "base_urls": {},
+  "active_provider": "deepseek",
+  "active_model": "deepseek-chat",
+  "generation_settings": {
+    "default_count": 20,
+    "default_difficulty": "advanced",
+    "auto_sync": true
+  }
+}

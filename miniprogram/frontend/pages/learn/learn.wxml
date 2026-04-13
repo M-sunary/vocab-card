@@ -1,0 +1,138 @@
+<!--学习页面-->
+<view class="container">
+  <!-- 加载状态 -->
+  <view wx:if="{{loading}}" class="loading">
+    <view class="loading-icon"></view>
+    <text>加载中...</text>
+  </view>
+
+  <!-- 学习完成 -->
+  <view wx:elif="{{completed}}" class="completed-section">
+    <view class="completed-icon">🎉</view>
+    <view class="completed-title">今日学习完成！</view>
+    <view class="completed-stats">
+      <view class="stat-item">
+        <view class="stat-value text-success">{{stats.correct}}</view>
+        <view class="stat-label">正确</view>
+      </view>
+      <view class="stat-item">
+        <view class="stat-value text-danger">{{stats.wrong}}</view>
+        <view class="stat-label">错误</view>
+      </view>
+    </view>
+    <button class="btn btn-primary" bindtap="restart">继续学习</button>
+  </view>
+
+  <!-- 学习卡片 -->
+  <block wx:elif="{{currentVocab}}">
+    <!-- 进度条 -->
+    <view class="progress-info">
+      <text>{{currentIndex + 1}} / {{vocabularies.length}}</text>
+      <view class="mini-progress">
+        <view class="mini-progress-bar" style="width: {{(currentIndex + 1) / vocabularies.length * 100}}%"></view>
+      </view>
+    </view>
+
+    <!-- 卡片 -->
+    <view class="card-wrapper" bindtap="flipCard">
+      <view class="vocab-card {{isFlipped ? 'flipped' : ''}}">
+        <!-- 正面 - 单词 -->
+        <view class="card-front">
+          <view class="word">{{currentVocab.word}}</view>
+          <view class="phonetic">{{currentVocab.phonetic}}</view>
+          <view class="scene-tag">{{currentVocab.scene}}</view>
+          <view class="tap-hint">点击翻转</view>
+        </view>
+
+        <!-- 背面 - 释义 -->
+        <view class="card-back">
+          <view class="word">{{currentVocab.word}}</view>
+          <view class="phonetic">{{currentVocab.phonetic}}</view>
+          <view class="meaning">{{currentVocab.meaning}}</view>
+          <view class="example" wx:if="{{currentVocab.example}}">
+            "{{currentVocab.example}}"
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 拼写练习 -->
+    <view wx:if="{{showSpelling}}" class="spelling-section">
+      <view class="spelling-title">请拼写这个单词：</view>
+      <input
+        class="spelling-input {{spellingResult === true ? 'correct' : spellingResult === false ? 'wrong' : ''}}"
+        placeholder="输入拼写"
+        value="{{spellingInput}}"
+        bindinput="onSpellingInput"
+        bindconfirm="submitSpelling"
+        focus="{{showSpelling}}"
+        disabled="{{spellingResult !== null}}"
+      />
+      <button
+        wx:if="{{spellingResult === null}}"
+        class="btn btn-primary"
+        bindtap="submitSpelling"
+        disabled="{{!spellingInput}}"
+      >
+        确认
+      </button>
+      <view wx:if="{{spellingResult === false}}" class="correct-answer">
+        正确答案：{{currentVocab.word}}
+      </view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="action-buttons">
+      <button
+        wx:if="{{!showSpelling && !isFlipped}}"
+        class="btn btn-outline"
+        bindtap="startSpelling"
+      >
+        ✏️ 拼写练习
+      </button>
+
+      <view wx:if="{{isFlipped && !showSpelling}}" class="rate-buttons">
+        <button class="rate-btn again" data-quality="0" bindtap="rateAnswer">
+          <text class="rate-label">重来</text>
+        </button>
+        <button class="rate-btn hard" data-quality="1" bindtap="rateAnswer">
+          <text class="rate-label">困难</text>
+        </button>
+        <button class="rate-btn good" data-quality="2" bindtap="rateAnswer">
+          <text class="rate-label">正确</text>
+        </button>
+        <button class="rate-btn easy" data-quality="3" bindtap="rateAnswer">
+          <text class="rate-label">简单</text>
+        </button>
+      </view>
+
+      <view wx:if="{{spellingResult !== null}}" class="rate-buttons">
+        <button class="rate-btn again" data-quality="0" bindtap="rateAnswer">
+          <text class="rate-label">重来</text>
+        </button>
+        <button
+          wx:if="{{spellingResult}}"
+          class="rate-btn good"
+          data-quality="2"
+          bindtap="rateAnswer"
+        >
+          <text class="rate-label">下一个</text>
+        </button>
+        <button
+          wx:else
+          class="rate-btn hard"
+          data-quality="1"
+          bindtap="rateAnswer"
+        >
+          <text class="rate-label">继续</text>
+        </button>
+      </view>
+    </view>
+  </block>
+
+  <!-- 无词汇 -->
+  <view wx:else class="empty-state">
+    <view class="empty-icon">📚</view>
+    <view class="empty-text">暂无待学习的词汇</view>
+  </view>
+</view>

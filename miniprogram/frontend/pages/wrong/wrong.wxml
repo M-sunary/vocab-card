@@ -1,0 +1,55 @@
+<!--错题集页面-->
+<view class="container">
+  <!-- 标题栏 -->
+  <view class="header">
+    <view class="title">📝 错题集 ({{wrongList.length}})</view>
+    <view class="toggle" bindtap="toggleShowResolved">
+      <text>显示历史</text>
+      <view class="checkbox {{showResolved ? 'checked' : ''}}"></view>
+    </view>
+  </view>
+
+  <!-- 加载状态 -->
+  <view wx:if="{{loading}}" class="loading">
+    <view class="loading-icon"></view>
+    <text>加载中...</text>
+  </view>
+
+  <!-- 错题列表 -->
+  <view wx:elif="{{wrongList.length > 0}}" class="wrong-list">
+    <view
+      class="wrong-item {{item.is_resolved ? 'resolved' : ''}}"
+      wx:for="{{wrongList}}"
+      wx:key="id"
+    >
+      <view class="wrong-info">
+        <view class="wrong-header">
+          <view class="wrong-count {{item.is_resolved ? 'text-success' : 'text-danger'}}">
+            {{item.is_resolved ? '✓' : '×' + item.wrong_count}}
+          </view>
+          <view class="wrong-word">{{item.word}}</view>
+          <view class="wrong-phonetic">{{item.phonetic}}</view>
+        </view>
+        <view class="wrong-meaning">{{item.meaning}}</view>
+        <view class="wrong-scene" wx:if="{{item.scene}}">{{item.scene}}</view>
+      </view>
+
+      <view
+        wx:if="{{!item.is_resolved}}"
+        class="remove-btn"
+        data-id="{{item.id}}"
+        bindtap="removeWrong"
+      >
+        ✕
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view wx:else class="empty-state">
+    <view class="empty-icon">✅</view>
+    <view class="empty-text">
+      {{showResolved ? '暂无错题记录' : '暂无错题，继续保持！'}}
+    </view>
+  </view>
+</view>

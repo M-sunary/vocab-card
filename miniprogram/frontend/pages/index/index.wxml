@@ -1,0 +1,88 @@
+<!--首页 Dashboard-->
+<view class="container">
+  <!-- 加载状态 -->
+  <view wx:if="{{loading}}" class="loading">
+    <view class="loading-icon"></view>
+    <text>加载中...</text>
+  </view>
+
+  <block wx:else>
+    <!-- 统计卡片 -->
+    <view class="stats-section">
+      <view class="section-title">📊 学习概览</view>
+
+      <view class="stats-grid">
+        <view class="stat-card">
+          <view class="stat-value text-primary">{{stats.total}}</view>
+          <view class="stat-label">总词汇</view>
+        </view>
+        <view class="stat-card">
+          <view class="stat-value text-success">{{stats.mastered}}</view>
+          <view class="stat-label">已掌握</view>
+        </view>
+        <view class="stat-card">
+          <view class="stat-value text-warning">{{stats.learning}}</view>
+          <view class="stat-label">学习中</view>
+        </view>
+        <view class="stat-card">
+          <view class="stat-value text-hint">{{stats.new}}</view>
+          <view class="stat-label">未学习</view>
+        </view>
+      </view>
+
+      <view class="today-stats">
+        <view class="today-item">
+          <view class="today-value text-danger">{{stats.due_today}}</view>
+          <view class="today-label">今日待复习</view>
+        </view>
+        <view class="today-item">
+          <view class="today-value text-success">{{stats.reviewed_today}}</view>
+          <view class="today-label">今日已复习</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 开始学习按钮 -->
+    <view class="action-section">
+      <view class="section-title">🎯 开始学习</view>
+
+      <button
+        class="btn btn-primary start-btn"
+        bindtap="startLearning"
+        disabled="{{stats.due_today === 0 && stats.new === 0}}"
+      >
+        <text wx:if="{{stats.due_today > 0}}">📖 开始复习 ({{stats.due_today}})</text>
+        <text wx:elif="{{stats.new > 0}}">📚 学习新词汇</text>
+        <text wx:else>✅ 今日已完成</text>
+      </button>
+    </view>
+
+    <!-- 场景进度 -->
+    <view class="progress-section">
+      <view class="section-title">📚 各场景学习进度</view>
+
+      <view class="scene-list">
+        <view
+          class="scene-item"
+          wx:for="{{sceneProgress}}"
+          wx:key="scene"
+        >
+          <view class="scene-info">
+            <text class="scene-name">{{item.scene}}</text>
+            <text class="scene-count">{{item.mastered + item.learning}}/{{item.total}}</text>
+          </view>
+          <view class="progress-bar">
+            <view
+              class="progress-learning"
+              style="width: {{(item.mastered + item.learning) / item.total * 100}}%"
+            ></view>
+            <view
+              class="progress-mastered"
+              style="width: {{item.mastered / item.total * 100}}%"
+            ></view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </block>
+</view>

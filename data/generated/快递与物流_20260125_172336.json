@@ -1,0 +1,82 @@
+[
+  {
+    "example": "You can use the tracking number to check your package status online.",
+    "meaning": "运单号，追踪号码",
+    "phonetic": "/ˈtrækɪŋ ˈnʌmbər/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "tracking number"
+  },
+  {
+    "example": "Your shipment is scheduled to arrive tomorrow.",
+    "meaning": "货物，装运",
+    "phonetic": "/ˈʃɪpmənt/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "shipment"
+  },
+  {
+    "example": "Please double-check your delivery address before placing the order.",
+    "meaning": "收货地址",
+    "phonetic": "/dɪˈlɪvəri ˈædres/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "delivery address"
+  },
+  {
+    "example": "Great news! Your package is out for delivery.",
+    "meaning": "正在派送中",
+    "phonetic": "/aʊt fɔr dɪˈlɪvəri/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "out for delivery"
+  },
+  {
+    "example": "Someone needs to be home to sign for the parcel.",
+    "meaning": "签收",
+    "phonetic": "/saɪn fɔr/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "sign for"
+  },
+  {
+    "example": "International shipments sometimes get delayed for customs clearance.",
+    "meaning": "清关",
+    "phonetic": "/ˈkʌstəmz ˈkliːrəns/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "customs clearance"
+  },
+  {
+    "example": "The estimated delivery date is shown on the order confirmation.",
+    "meaning": "预计送达日期",
+    "phonetic": "/ˈɛstəˌmeɪtɪd dɪˈlɪvəri deɪt/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "estimated delivery date"
+  },
+  {
+    "example": "You can collect your package from the designated pickup location.",
+    "meaning": "自提点",
+    "phonetic": "/ˈpɪkˌʌp loʊˈkeɪʃən/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "pickup location"
+  },
+  {
+    "example": "I received a notification that my package is delayed due to bad weather.",
+    "meaning": "包裹延误",
+    "phonetic": "/ˈpækɪdʒ dɪˈleɪd/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "package delayed"
+  },
+  {
+    "example": "If you need to return the item, you can print a return label from the website.",
+    "meaning": "退货标签",
+    "phonetic": "/rɪˈtɜːrn ˈleɪbəl/",
+    "scene": "快递与物流",
+    "week": 13,
+    "word": "return label"
+  }
+]

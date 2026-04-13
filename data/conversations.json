@@ -1,0 +1,344 @@
+[
+  {
+    "scene": "日常问候与寒暄",
+    "title": "老朋友偶遇",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hey, long time no see! How's it going?", "chinese": "嘿，好久不见！最近怎么样？", "key_words": ["long time no see", "How's it going"], "blank_positions": [1, 5]},
+      {"role": "B", "english": "Pretty good! What's up with you?", "chinese": "挺好的！你呢？", "key_words": ["What's up"], "blank_positions": [2]},
+      {"role": "A", "english": "Can't complain. We should catch up sometime!", "chinese": "还行吧。我们找时间聚聚！", "key_words": ["catch up"], "blank_positions": [4]},
+      {"role": "B", "english": "Absolutely! Catch you later!", "chinese": "当然！回头见！", "key_words": ["Absolutely", "Catch you later"], "blank_positions": [0, 1]}
+    ]
+  },
+  {
+    "scene": "日常问候与寒暄",
+    "title": "初次见面",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hi, I'm Tom. Nice to meet you.", "chinese": "嗨，我是汤姆。很高兴认识你。", "key_words": ["Nice to meet you"], "blank_positions": [4, 5, 6]},
+      {"role": "B", "english": "Likewise! I'm Sarah.", "chinese": "我也是！我是莎拉。", "key_words": ["Likewise"], "blank_positions": [0]},
+      {"role": "A", "english": "So, what do you do?", "chinese": "那么，你是做什么工作的？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "I work in marketing. Take care!", "chinese": "我做市场营销。保重！", "key_words": ["Take care"], "blank_positions": [5]}
+    ]
+  },
+  {
+    "scene": "餐厅与点餐",
+    "title": "餐厅订位",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hi, table for two, please.", "chinese": "你好，两位。", "key_words": ["table for two"], "blank_positions": [1, 2, 3]},
+      {"role": "B", "english": "Sure. Do you have a reservation?", "chinese": "好的。您有预订吗？", "key_words": ["reservation"], "blank_positions": [5]},
+      {"role": "A", "english": "No, we don't. Is there a wait?", "chinese": "没有。需要等位吗？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "Just about 10 minutes. Please have a seat.", "chinese": "大约10分钟。请坐。", "key_words": [], "blank_positions": []}
+    ]
+  },
+  {
+    "scene": "餐厅与点餐",
+    "title": "点餐与结账",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Could I see the menu, please?", "chinese": "可以给我看看菜单吗？", "key_words": ["menu"], "blank_positions": [4]},
+      {"role": "B", "english": "Of course. Are you ready to order?", "chinese": "当然。您准备好点餐了吗？", "key_words": ["order"], "blank_positions": [6]},
+      {"role": "A", "english": "What do you recommend?", "chinese": "你推荐什么？", "key_words": ["recommend"], "blank_positions": [3]},
+      {"role": "B", "english": "Our steak is very popular. It comes with an appetizer.", "chinese": "我们的牛排很受欢迎。附带一份开胃菜。", "key_words": ["appetizer"], "blank_positions": [10]},
+      {"role": "A", "english": "Sounds good. Could I have the bill, please?", "chinese": "听起来不错。请把账单给我。", "key_words": ["bill"], "blank_positions": [6]}
+    ]
+  },
+  {
+    "scene": "餐厅与点餐",
+    "title": "外带点餐",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "For here or to go?", "chinese": "堂食还是外带？", "key_words": ["to go"], "blank_positions": [3, 4]},
+      {"role": "B", "english": "To go, please.", "chinese": "外带，谢谢。", "key_words": ["To go"], "blank_positions": [0, 1]},
+      {"role": "A", "english": "Would you like to dine in next time?", "chinese": "下次要堂食吗？", "key_words": ["dine in"], "blank_positions": [4, 5]},
+      {"role": "B", "english": "Sure! Don't forget the tip.", "chinese": "好的！别忘了小费。", "key_words": ["tip"], "blank_positions": [5]}
+    ]
+  },
+  {
+    "scene": "购物场景",
+    "title": "服装店试穿",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hi, can I help you?", "chinese": "你好，需要帮忙吗？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "I'm just browsing, thanks.", "chinese": "我只是随便看看，谢谢。", "key_words": ["browsing"], "blank_positions": [2]},
+      {"role": "A", "english": "Let me know if you need anything.", "chinese": "需要什么请告诉我。", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "Actually, can I try this on? Where's the fitting room?", "chinese": "实际上，我能试穿这个吗？试衣间在哪里？", "key_words": ["try on", "fitting room"], "blank_positions": [3, 5, 8, 9]}
+    ]
+  },
+  {
+    "scene": "购物场景",
+    "title": "结账与退换",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "I'd like to buy this. Is there any discount?", "chinese": "我想买这个。有折扣吗？", "key_words": ["discount"], "blank_positions": [8]},
+      {"role": "B", "english": "Yes, it's on sale! 20% off.", "chinese": "是的，正在打折！八折。", "key_words": ["on sale"], "blank_positions": [3, 4]},
+      {"role": "A", "english": "Great! Cash or card?", "chinese": "太好了！现金还是刷卡？", "key_words": ["Cash or card"], "blank_positions": [1, 2, 3]},
+      {"role": "B", "english": "Either is fine. Would you like a receipt?", "chinese": "都可以。需要收据吗？", "key_words": ["receipt"], "blank_positions": [7]}
+    ]
+  },
+  {
+    "scene": "购物场景",
+    "title": "尺码与退换",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Do you have this in a larger size?", "chinese": "这个有大一号的吗？", "key_words": ["size"], "blank_positions": [6]},
+      {"role": "B", "english": "Let me check. Would you like to exchange it?", "chinese": "我查一下。您想换一个吗？", "key_words": ["exchange"], "blank_positions": [6]},
+      {"role": "A", "english": "Actually, I'd like a refund instead.", "chinese": "实际上，我想退款。", "key_words": ["refund"], "blank_positions": [4]},
+      {"role": "B", "english": "Sure, do you have the receipt?", "chinese": "好的，您有收据吗？", "key_words": ["receipt"], "blank_positions": [5]}
+    ]
+  },
+  {
+    "scene": "职场基础",
+    "title": "安排会议",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "We need to schedule a meeting for next week.", "chinese": "我们需要安排下周的会议。", "key_words": ["schedule", "meeting"], "blank_positions": [3, 5]},
+      {"role": "B", "english": "Sure, let me check my schedule. When's the deadline?", "chinese": "好的，让我看看我的日程。截止日期是什么时候？", "key_words": ["schedule", "deadline"], "blank_positions": [5, 8]},
+      {"role": "A", "english": "We need to wrap up by Friday. Can you follow up with the team?", "chinese": "我们需要在周五前完成。你能跟进团队吗？", "key_words": ["wrap up", "follow up"], "blank_positions": [3, 4, 8, 9]},
+      {"role": "B", "english": "I'll get back to you on that ASAP.", "chinese": "我会尽快回复你。", "key_words": ["get back to", "ASAP"], "blank_positions": [1, 2, 3, 6]}
+    ]
+  },
+  {
+    "scene": "职场基础",
+    "title": "项目讨论",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Let's touch base on the project status.", "chinese": "让我们简单沟通一下项目状态。", "key_words": ["touch base"], "blank_positions": [1, 2]},
+      {"role": "B", "english": "Sure. FYI, we're slightly behind schedule.", "chinese": "好的。供参考，我们进度有点落后。", "key_words": ["FYI"], "blank_positions": [1]},
+      {"role": "A", "english": "Are we on the same page about the priorities?", "chinese": "我们对优先级达成共识了吗？", "key_words": ["on the same page"], "blank_positions": [2, 3, 4, 5]},
+      {"role": "B", "english": "Yes. Let's wrap up and move forward.", "chinese": "是的。让我们总结一下继续前进。", "key_words": ["wrap up"], "blank_positions": [2, 3]}
+    ]
+  },
+  {
+    "scene": "旅行与交通",
+    "title": "机场办理登机",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Hi, I'd like to check in for my flight.", "chinese": "你好，我想办理登机手续。", "key_words": ["check in"], "blank_positions": [4, 5]},
+      {"role": "B", "english": "Sure. May I see your boarding pass and passport?", "chinese": "好的。我能看一下您的登机牌和护照吗？", "key_words": ["boarding pass"], "blank_positions": [5, 6]},
+      {"role": "A", "english": "Here you go. Which gate is my flight?", "chinese": "给你。我的航班是哪个登机口？", "key_words": ["gate"], "blank_positions": [4]},
+      {"role": "B", "english": "Gate 23. There's a slight delay of 30 minutes.", "chinese": "23号登机口。航班延误了30分钟。", "key_words": ["Gate", "delay"], "blank_positions": [0, 4]}
+    ]
+  },
+  {
+    "scene": "旅行与交通",
+    "title": "入境海关",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Welcome. What's the purpose of your visit?", "chinese": "欢迎。您此行的目的是什么？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "I'm here for vacation. I have a round-trip ticket.", "chinese": "我来度假的。我有往返机票。", "key_words": ["round-trip"], "blank_positions": [7]},
+      {"role": "A", "english": "Do you have anything to declare?", "chinese": "您有什么需要申报的吗？", "key_words": ["declare"], "blank_positions": [5]},
+      {"role": "B", "english": "Nothing to declare. Where is baggage claim?", "chinese": "没有需要申报的。行李提取处在哪里？", "key_words": ["declare", "baggage claim"], "blank_positions": [2, 5, 6]}
+    ]
+  },
+  {
+    "scene": "旅行与交通",
+    "title": "买票",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "I'd like a one-way ticket to London, please.", "chinese": "我想要一张去伦敦的单程票。", "key_words": ["one-way"], "blank_positions": [3]},
+      {"role": "B", "english": "Would you prefer a round-trip instead?", "chinese": "您更想要往返票吗？", "key_words": ["round-trip"], "blank_positions": [4]},
+      {"role": "A", "english": "No, just one-way. Is there a layover?", "chinese": "不，单程就好。有转机吗？", "key_words": ["one-way", "layover"], "blank_positions": [2, 6]},
+      {"role": "B", "english": "Yes, a 2-hour layover in Paris.", "chinese": "是的，在巴黎转机2小时。", "key_words": ["layover"], "blank_positions": [3]}
+    ]
+  },
+  {
+    "scene": "酒店住宿",
+    "title": "酒店入住",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hi, I'd like to check in. I have a reservation under Smith.", "chinese": "你好，我想办理入住。我用史密斯的名字预订的。", "key_words": ["check in", "reservation"], "blank_positions": [4, 5, 9]},
+      {"role": "B", "english": "Welcome! You've booked a double room for two nights, correct?", "chinese": "欢迎！您预订了两晚的双人间，对吗？", "key_words": ["double room"], "blank_positions": [4, 5]},
+      {"role": "A", "english": "Yes, that's right. Is breakfast complimentary?", "chinese": "是的，没错。早餐是免费的吗？", "key_words": ["complimentary"], "blank_positions": [6]},
+      {"role": "B", "english": "Yes, breakfast is included. What time would you like a wake-up call?", "chinese": "是的，含早餐。您想几点叫醒服务？", "key_words": ["wake-up call"], "blank_positions": [10]}
+    ]
+  },
+  {
+    "scene": "酒店住宿",
+    "title": "客房服务",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Hello, this is room 305. I'd like to order room service.", "chinese": "你好，这是305房间。我想点客房服务。", "key_words": ["room service"], "blank_positions": [9, 10]},
+      {"role": "B", "english": "Certainly. What would you like?", "chinese": "当然。您想要什么？", "key_words": [], "blank_positions": []},
+      {"role": "A", "english": "A sandwich, please. Also, could you send housekeeping?", "chinese": "一份三明治。另外，能派人来打扫房间吗？", "key_words": ["housekeeping"], "blank_positions": [7]},
+      {"role": "B", "english": "Of course. What time is check out?", "chinese": "当然。退房时间是几点？", "key_words": ["check out"], "blank_positions": [5, 6]}
+    ]
+  },
+  {
+    "scene": "酒店住宿",
+    "title": "询问设施",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Do you have any vacancies for tonight?", "chinese": "今晚有空房吗？", "key_words": ["vacancy"], "blank_positions": [3]},
+      {"role": "B", "english": "Yes, we do. What amenities are you looking for?", "chinese": "有的。您需要什么设施？", "key_words": ["amenities"], "blank_positions": [5]},
+      {"role": "A", "english": "Is there a gym? And is Wi-Fi complimentary?", "chinese": "有健身房吗？Wi-Fi是免费的吗？", "key_words": ["complimentary"], "blank_positions": [8]},
+      {"role": "B", "english": "Yes to both! Enjoy your stay.", "chinese": "都有！祝您入住愉快。", "key_words": [], "blank_positions": []}
+    ]
+  },
+  {
+    "scene": "看病就医",
+    "title": "预约看诊",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "I'd like to make an appointment with Dr. Lee.", "chinese": "我想预约李医生。", "key_words": ["appointment"], "blank_positions": [5]},
+      {"role": "B", "english": "Sure. What are your symptoms?", "chinese": "好的。您有什么症状？", "key_words": ["symptoms"], "blank_positions": [4]},
+      {"role": "A", "english": "I have a fever and a sore throat.", "chinese": "我发烧而且喉咙痛。", "key_words": ["fever", "sore throat"], "blank_positions": [3, 6, 7]},
+      {"role": "B", "english": "I see. Are you allergic to any medication?", "chinese": "明白了。您对什么药物过敏吗？", "key_words": ["allergic"], "blank_positions": [4]}
+    ]
+  },
+  {
+    "scene": "看病就医",
+    "title": "取药咨询",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Here's my prescription. Where's the pharmacy?", "chinese": "这是我的处方。药房在哪里？", "key_words": ["prescription", "pharmacy"], "blank_positions": [2, 5]},
+      {"role": "B", "english": "The pharmacy is on the first floor. Do you have insurance?", "chinese": "药房在一楼。您有保险吗？", "key_words": ["pharmacy", "insurance"], "blank_positions": [1, 9]},
+      {"role": "A", "english": "Yes, I do. Are there any side effects I should know about?", "chinese": "有的。有什么我应该知道的副作用吗？", "key_words": ["side effects"], "blank_positions": [6, 7]},
+      {"role": "B", "english": "Minor headache is possible. Take it with food.", "chinese": "可能会有轻微头痛。和食物一起服用。", "key_words": ["headache"], "blank_positions": [1]}
+    ]
+  },
+  {
+    "scene": "求职面试",
+    "title": "面试开场",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Thank you for coming in. Tell me about your experience.", "chinese": "感谢您来面试。请介绍一下您的经验。", "key_words": ["experience"], "blank_positions": [9]},
+      {"role": "B", "english": "I have 5 years of experience in marketing. I'm qualified for this role.", "chinese": "我有5年的市场营销经验。我有资格胜任这个职位。", "key_words": ["experience", "qualified"], "blank_positions": [5, 10]},
+      {"role": "A", "english": "What are your strengths and weaknesses?", "chinese": "你的优势和弱点是什么？", "key_words": ["strengths", "weaknesses"], "blank_positions": [3, 5]},
+      {"role": "B", "english": "My strength is problem-solving. My weakness is public speaking.", "chinese": "我的优势是解决问题。我的弱点是公开演讲。", "key_words": ["strength", "weakness"], "blank_positions": [1, 5]}
+    ]
+  },
+  {
+    "scene": "求职面试",
+    "title": "薪资福利讨论",
+    "difficulty": 3,
+    "lines": [
+      {"role": "A", "english": "We'd like to hire you. Let's discuss salary and benefits.", "chinese": "我们想雇用您。让我们讨论一下薪资和福利。", "key_words": ["hire", "salary", "benefits"], "blank_positions": [3, 7, 9]},
+      {"role": "B", "english": "Thank you! What's the salary range for this position?", "chinese": "谢谢！这个职位的薪资范围是多少？", "key_words": ["salary"], "blank_positions": [3]},
+      {"role": "A", "english": "The range is $60-80K. We also offer health benefits.", "chinese": "范围是6-8万美元。我们也提供健康福利。", "key_words": ["benefits"], "blank_positions": [10]},
+      {"role": "B", "english": "That sounds reasonable. When can I start?", "chinese": "听起来很合理。我什么时候可以开始？", "key_words": [], "blank_positions": []}
+    ]
+  },
+  {
+    "scene": "求职面试",
+    "title": "投递简历",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "I'd like to apply for this position.", "chinese": "我想申请这个职位。", "key_words": ["apply for"], "blank_positions": [3, 4]},
+      {"role": "B", "english": "Great! Please submit your resume.", "chinese": "好的！请提交您的简历。", "key_words": ["resume"], "blank_positions": [4]},
+      {"role": "A", "english": "Here it is. When is the interview?", "chinese": "给你。面试是什么时候？", "key_words": ["interview"], "blank_positions": [5]},
+      {"role": "B", "english": "We'll contact you next week.", "chinese": "我们下周联系您。", "key_words": [], "blank_positions": []}
+    ]
+  },
+  {
+    "scene": "电话沟通",
+    "title": "商务电话",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Hello, may I speak to Mr. Johnson?", "chinese": "你好，我能和约翰逊先生通话吗？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "Speaking. How can I help you?", "chinese": "我就是。有什么可以帮您的？", "key_words": ["Speaking"], "blank_positions": [0]},
+      {"role": "A", "english": "I'm calling about the proposal. Can you hold on for a moment?", "chinese": "我打电话是关于提案的事。您能稍等一下吗？", "key_words": ["hold on"], "blank_positions": [9, 10]},
+      {"role": "B", "english": "Sure. Or would you like me to call you back later?", "chinese": "好的。或者您希望我稍后回电给您？", "key_words": ["call back"], "blank_positions": [7, 8]}
+    ]
+  },
+  {
+    "scene": "电话沟通",
+    "title": "电话问题",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Hello? I can't hear you. You're breaking up.", "chinese": "喂？我听不清。信号不好。", "key_words": ["breaking up"], "blank_positions": [6, 7]},
+      {"role": "B", "english": "Can you speak up? The signal is bad.", "chinese": "你能大声点吗？信号不好。", "key_words": ["speak up"], "blank_positions": [2, 3]},
+      {"role": "A", "english": "Sorry, we got cut off. Let me call you back.", "chinese": "抱歉，电话断了。我给你回电。", "key_words": ["got cut off", "call back"], "blank_positions": [2, 3, 4, 8, 9]},
+      {"role": "B", "english": "No problem. Talk to you soon.", "chinese": "没问题。待会聊。", "key_words": [], "blank_positions": []}
+    ]
+  },
+  {
+    "scene": "电话沟通",
+    "title": "转接与留言",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Could you put me through to the sales department?", "chinese": "能帮我转接到销售部门吗？", "key_words": ["put through"], "blank_positions": [2, 3]},
+      {"role": "B", "english": "I'm sorry, the line is busy. Would you like to leave a message?", "chinese": "抱歉，线路正忙。您要留言吗？", "key_words": ["leave a message"], "blank_positions": [10, 11, 12]},
+      {"role": "A", "english": "Yes, please tell them to call me back.", "chinese": "好的，请让他们给我回电。", "key_words": ["call back"], "blank_positions": [6, 7]},
+      {"role": "B", "english": "Sure. Sorry, but I think you have the wrong number.", "chinese": "好的。抱歉，我想您打错电话了。", "key_words": ["wrong number"], "blank_positions": [9, 10]}
+    ]
+  },
+  {
+    "scene": "社交与邀约",
+    "title": "周末邀约",
+    "difficulty": 1,
+    "lines": [
+      {"role": "A", "english": "Hey, wanna hang out this weekend?", "chinese": "嘿，这周末想出去玩吗？", "key_words": ["hang out"], "blank_positions": [2, 3]},
+      {"role": "B", "english": "Sure! Let's grab a drink. It's my treat!", "chinese": "好啊！我们去喝一杯。我请客！", "key_words": ["grab a drink", "my treat"], "blank_positions": [2, 3, 4, 6, 7]},
+      {"role": "A", "english": "Nice! Should we split the bill or...?", "chinese": "不错！我们AA还是...？", "key_words": ["split the bill"], "blank_positions": [3, 4, 5]},
+      {"role": "B", "english": "No way, count me in! I'll pay this time.", "chinese": "不用，算我一个！这次我付。", "key_words": ["count me in"], "blank_positions": [2, 3, 4]}
+    ]
+  },
+  {
+    "scene": "社交与邀约",
+    "title": "婉拒邀请",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "We're having a party on Saturday. Can you make it?", "chinese": "我们周六有个派对。你能来吗？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "I'd love to, but can I take a rain check? I'm busy that day.", "chinese": "我很想去，但能改天吗？那天我有事。", "key_words": ["rain check"], "blank_positions": [8, 9]},
+      {"role": "A", "english": "No problem. Just RSVP when you're free.", "chinese": "没问题。有空的时候回复我。", "key_words": ["RSVP"], "blank_positions": [3]},
+      {"role": "B", "english": "Thanks for understanding. I'll definitely show up next time!", "chinese": "谢谢理解。下次我一定到场！", "key_words": ["show up"], "blank_positions": [6, 7]}
+    ]
+  },
+  {
+    "scene": "社交与邀约",
+    "title": "爽约道歉",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Hey, you were a no-show yesterday! What happened?", "chinese": "嘿，你昨天放鸽子了！怎么回事？", "key_words": ["no-show"], "blank_positions": [4]},
+      {"role": "B", "english": "I'm so sorry! Something came up. I'll pass on the next party.", "chinese": "太抱歉了！临时有事。下次派对我就不参加了。", "key_words": ["I'll pass"], "blank_positions": [7, 8]},
+      {"role": "A", "english": "That's okay. Just show up next time!", "chinese": "没关系。下次记得来！", "key_words": ["show up"], "blank_positions": [3, 4]},
+      {"role": "B", "english": "I will! Count me in for the next one.", "chinese": "我会的！下次算我一个。", "key_words": ["Count me in"], "blank_positions": [2, 3, 4]}
+    ]
+  },
+  {
+    "scene": "紧急情况",
+    "title": "紧急求助",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Help! This is an emergency! Someone is injured!", "chinese": "救命！这是紧急情况！有人受伤了！", "key_words": ["Help", "emergency", "injured"], "blank_positions": [0, 4, 7]},
+      {"role": "B", "english": "Stay calm. Is the person conscious or unconscious?", "chinese": "保持冷静。这个人有意识还是失去意识了？", "key_words": ["unconscious"], "blank_positions": [8]},
+      {"role": "A", "english": "He's unconscious! Call an ambulance!", "chinese": "他失去意识了！叫救护车！", "key_words": ["unconscious", "ambulance"], "blank_positions": [1, 4]},
+      {"role": "B", "english": "I'm calling 911 now. The ambulance is on the way.", "chinese": "我正在打911。救护车正在路上。", "key_words": ["ambulance"], "blank_positions": [5]}
+    ]
+  },
+  {
+    "scene": "紧急情况",
+    "title": "物品丢失",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "Excuse me, my wallet was stolen! I need to call the police.", "chinese": "打扰一下，我的钱包被偷了！我需要报警。", "key_words": ["stolen", "police"], "blank_positions": [4, 10]},
+      {"role": "B", "english": "That's terrible. Do you know when it happened?", "chinese": "太糟糕了。你知道什么时候发生的吗？", "key_words": [], "blank_positions": []},
+      {"role": "A", "english": "I'm not sure. I'm lost too. Where is the embassy?", "chinese": "我不确定。我也迷路了。大使馆在哪里？", "key_words": ["lost", "embassy"], "blank_positions": [4, 9]},
+      {"role": "B", "english": "I'll help you find it. Let me call the fire department just in case.", "chinese": "我帮你找。以防万一让我打电话给消防队。", "key_words": ["fire department"], "blank_positions": [8, 9]}
+    ]
+  },
+  {
+    "scene": "表达观点与情绪",
+    "title": "意见讨论",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "In my opinion, we should postpone the launch.", "chinese": "在我看来，我们应该推迟发布。", "key_words": ["In my opinion"], "blank_positions": [0, 1, 2]},
+      {"role": "B", "english": "I disagree. I think we're ready.", "chinese": "我不同意。我认为我们准备好了。", "key_words": ["I disagree", "I think"], "blank_positions": [0, 1, 2, 3]},
+      {"role": "A", "english": "That makes sense, but I'm not sure about the timing.", "chinese": "有道理，但我不确定时机是否合适。", "key_words": ["That makes sense", "I'm not sure"], "blank_positions": [0, 1, 2, 4, 5, 6]},
+      {"role": "B", "english": "I understand. I agree we need more discussion.", "chinese": "我理解。我同意我们需要更多讨论。", "key_words": ["I agree"], "blank_positions": [2, 3]}
+    ]
+  },
+  {
+    "scene": "表达观点与情绪",
+    "title": "情绪表达",
+    "difficulty": 2,
+    "lines": [
+      {"role": "A", "english": "How are you feeling about the results?", "chinese": "你对结果感觉怎么样？", "key_words": [], "blank_positions": []},
+      {"role": "B", "english": "I'm a bit disappointed, to be honest.", "chinese": "说实话，我有点失望。", "key_words": ["disappointed"], "blank_positions": [3]},
+      {"role": "A", "english": "I understand. But I'm excited about the next opportunity!", "chinese": "我理解。但我对下一个机会很兴奋！", "key_words": ["excited"], "blank_positions": [5]},
+      {"role": "B", "english": "You're right. I'm relieved it's finally over. I was so frustrated!", "chinese": "你说得对。我很庆幸终于结束了。我太沮丧了！", "key_words": ["relieved", "frustrated"], "blank_positions": [4, 11]}
+    ]
+  }
+]

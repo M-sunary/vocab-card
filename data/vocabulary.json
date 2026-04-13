@@ -1,0 +1,946 @@
+[
+  {
+    "word": "How's it going?",
+    "phonetic": "/haʊz ɪt ˈɡoʊɪŋ/",
+    "meaning": "最近怎么样？",
+    "example": "Hey, how's it going?",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "What's up?",
+    "phonetic": "/wɑːts ʌp/",
+    "meaning": "怎么了？/你好",
+    "example": "What's up, man?",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "Long time no see",
+    "phonetic": "/lɔːŋ taɪm noʊ siː/",
+    "meaning": "好久不见",
+    "example": "Long time no see! How have you been?",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "Take care",
+    "phonetic": "/teɪk ker/",
+    "meaning": "保重",
+    "example": "See you later, take care!",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "Catch you later",
+    "phonetic": "/kætʃ ju ˈleɪtər/",
+    "meaning": "回头见",
+    "example": "I gotta go. Catch you later!",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "Nice to meet you",
+    "phonetic": "/naɪs tə miːt ju/",
+    "meaning": "很高兴认识你",
+    "example": "Nice to meet you. I'm Tom.",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "Likewise",
+    "phonetic": "/ˈlaɪkwaɪz/",
+    "meaning": "我也是/同样",
+    "example": "Nice to meet you. - Likewise!",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "absolutely",
+    "phonetic": "/ˌæbsəˈluːtli/",
+    "meaning": "当然/绝对",
+    "example": "Are you coming? - Absolutely!",
+    "scene": "日常问候与寒暄",
+    "week": 1
+  },
+  {
+    "word": "table for two",
+    "phonetic": "/ˈteɪbl fɔːr tuː/",
+    "meaning": "两位",
+    "example": "Hi, table for two, please.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "menu",
+    "phonetic": "/ˈmenjuː/",
+    "meaning": "菜单",
+    "example": "Could I see the menu?",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "order",
+    "phonetic": "/ˈɔːrdər/",
+    "meaning": "点餐",
+    "example": "Are you ready to order?",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "recommend",
+    "phonetic": "/ˌrekəˈmend/",
+    "meaning": "推荐",
+    "example": "What do you recommend?",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "appetizer",
+    "phonetic": "/ˈæpɪtaɪzər/",
+    "meaning": "开胃菜",
+    "example": "I'll start with an appetizer.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "main course",
+    "phonetic": "/meɪn kɔːrs/",
+    "meaning": "主菜",
+    "example": "For the main course, I'll have steak.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "bill",
+    "phonetic": "/bɪl/",
+    "meaning": "账单",
+    "example": "Could I have the bill, please?",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "tip",
+    "phonetic": "/tɪp/",
+    "meaning": "小费",
+    "example": "The tip is included.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "to go",
+    "phonetic": "/tə ɡoʊ/",
+    "meaning": "打包/外带",
+    "example": "I'd like this to go.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "dine in",
+    "phonetic": "/daɪn ɪn/",
+    "meaning": "堂食",
+    "example": "For here or to go? - Dine in.",
+    "scene": "餐厅与点餐",
+    "week": 2
+  },
+  {
+    "word": "browse",
+    "phonetic": "/braʊz/",
+    "meaning": "随便看看",
+    "example": "I'm just browsing, thanks.",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "try on",
+    "phonetic": "/traɪ ɑːn/",
+    "meaning": "试穿",
+    "example": "Can I try this on?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "fitting room",
+    "phonetic": "/ˈfɪtɪŋ ruːm/",
+    "meaning": "试衣间",
+    "example": "Where's the fitting room?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "size",
+    "phonetic": "/saɪz/",
+    "meaning": "尺码",
+    "example": "Do you have this in a larger size?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "discount",
+    "phonetic": "/ˈdɪskaʊnt/",
+    "meaning": "折扣",
+    "example": "Is there any discount?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "on sale",
+    "phonetic": "/ɑːn seɪl/",
+    "meaning": "打折中",
+    "example": "These shoes are on sale.",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "meaning": "收据",
+    "example": "Could I have a receipt?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "refund",
+    "phonetic": "/ˈriːfʌnd/",
+    "meaning": "退款",
+    "example": "I'd like a refund, please.",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "换货",
+    "example": "Can I exchange this?",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "cash or card",
+    "phonetic": "/kæʃ ɔːr kɑːrd/",
+    "meaning": "现金还是刷卡",
+    "example": "Cash or card? - Card, please.",
+    "scene": "购物场景",
+    "week": 3
+  },
+  {
+    "word": "meeting",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "meaning": "会议",
+    "example": "We have a meeting at 10.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "meaning": "截止日期",
+    "example": "When is the deadline?",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "schedule",
+    "phonetic": "/ˈskedʒuːl/",
+    "meaning": "日程安排",
+    "example": "Let me check my schedule.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "follow up",
+    "phonetic": "/ˈfɑːloʊ ʌp/",
+    "meaning": "跟进",
+    "example": "I'll follow up on this.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "get back to",
+    "phonetic": "/ɡet bæk tə/",
+    "meaning": "稍后回复",
+    "example": "Let me get back to you on that.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "ASAP",
+    "phonetic": "/ˌeɪ es eɪ ˈpiː/",
+    "meaning": "尽快",
+    "example": "I need this ASAP.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "FYI",
+    "phonetic": "/ˌef waɪ ˈaɪ/",
+    "meaning": "供参考",
+    "example": "FYI, the meeting is postponed.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "touch base",
+    "phonetic": "/tʌtʃ beɪs/",
+    "meaning": "简短沟通",
+    "example": "Let's touch base tomorrow.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "on the same page",
+    "phonetic": "/ɑːn ðə seɪm peɪdʒ/",
+    "meaning": "达成共识",
+    "example": "Are we on the same page?",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "wrap up",
+    "phonetic": "/ræp ʌp/",
+    "meaning": "结束/总结",
+    "example": "Let's wrap up the meeting.",
+    "scene": "职场基础",
+    "week": 4
+  },
+  {
+    "word": "one-way",
+    "phonetic": "/wʌn weɪ/",
+    "meaning": "单程",
+    "example": "A one-way ticket to London, please.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "round-trip",
+    "phonetic": "/raʊnd trɪp/",
+    "meaning": "往返",
+    "example": "I need a round-trip ticket.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "boarding pass",
+    "phonetic": "/ˈbɔːrdɪŋ pæs/",
+    "meaning": "登机牌",
+    "example": "Here's my boarding pass.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "gate",
+    "phonetic": "/ɡeɪt/",
+    "meaning": "登机口",
+    "example": "Which gate is my flight?",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "meaning": "延误",
+    "example": "The flight is delayed by 2 hours.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "layover",
+    "phonetic": "/ˈleɪoʊvər/",
+    "meaning": "转机停留",
+    "example": "I have a 3-hour layover in Dubai.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "baggage claim",
+    "phonetic": "/ˈbæɡɪdʒ kleɪm/",
+    "meaning": "行李提取",
+    "example": "Where is baggage claim?",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "customs",
+    "phonetic": "/ˈkʌstəmz/",
+    "meaning": "海关",
+    "example": "Go through customs first.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "declare",
+    "phonetic": "/dɪˈkler/",
+    "meaning": "申报",
+    "example": "Anything to declare? - Nothing.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "jet lag",
+    "phonetic": "/dʒet læɡ/",
+    "meaning": "时差反应",
+    "example": "I'm suffering from jet lag.",
+    "scene": "旅行与交通",
+    "week": 5
+  },
+  {
+    "word": "reservation",
+    "phonetic": "/ˌrezərˈveɪʃn/",
+    "meaning": "预订",
+    "example": "I have a reservation under Smith.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "check in",
+    "phonetic": "/tʃek ɪn/",
+    "meaning": "入住",
+    "example": "I'd like to check in, please.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "check out",
+    "phonetic": "/tʃek aʊt/",
+    "meaning": "退房",
+    "example": "What time is check-out?",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "vacancy",
+    "phonetic": "/ˈveɪkənsi/",
+    "meaning": "空房",
+    "example": "Do you have any vacancies?",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "double room",
+    "phonetic": "/ˈdʌbl ruːm/",
+    "meaning": "双人间",
+    "example": "A double room for two nights.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "complimentary",
+    "phonetic": "/ˌkɑːmplɪˈmentəri/",
+    "meaning": "免费赠送的",
+    "example": "Breakfast is complimentary.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "amenities",
+    "phonetic": "/əˈmenətiz/",
+    "meaning": "设施/便利设施",
+    "example": "What amenities do you have?",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "room service",
+    "phonetic": "/ruːm ˈsɜːrvɪs/",
+    "meaning": "客房服务",
+    "example": "I'd like to order room service.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "housekeeping",
+    "phonetic": "/ˈhaʊskiːpɪŋ/",
+    "meaning": "客房清洁",
+    "example": "Could you send housekeeping?",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "wake-up call",
+    "phonetic": "/weɪk ʌp kɔːl/",
+    "meaning": "叫醒服务",
+    "example": "I need a wake-up call at 7 AM.",
+    "scene": "酒店住宿",
+    "week": 6
+  },
+  {
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "meaning": "预约",
+    "example": "I'd like to make an appointment.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "symptom",
+    "phonetic": "/ˈsɪmptəm/",
+    "meaning": "症状",
+    "example": "What are your symptoms?",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "fever",
+    "phonetic": "/ˈfiːvər/",
+    "meaning": "发烧",
+    "example": "I have a fever.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "sore throat",
+    "phonetic": "/sɔːr θroʊt/",
+    "meaning": "喉咙痛",
+    "example": "I have a sore throat.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "headache",
+    "phonetic": "/ˈhedeɪk/",
+    "meaning": "头痛",
+    "example": "I've had a headache all day.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "prescription",
+    "phonetic": "/prɪˈskrɪpʃn/",
+    "meaning": "处方",
+    "example": "Here's your prescription.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "pharmacy",
+    "phonetic": "/ˈfɑːrməsi/",
+    "meaning": "药房",
+    "example": "Where's the nearest pharmacy?",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "allergic",
+    "phonetic": "/əˈlɜːrdʒɪk/",
+    "meaning": "过敏的",
+    "example": "I'm allergic to penicillin.",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "meaning": "保险",
+    "example": "Do you accept insurance?",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "side effect",
+    "phonetic": "/saɪd ɪˈfekt/",
+    "meaning": "副作用",
+    "example": "Are there any side effects?",
+    "scene": "看病就医",
+    "week": 7
+  },
+  {
+    "word": "resume",
+    "phonetic": "/ˈrezəmeɪ/",
+    "meaning": "简历",
+    "example": "Please submit your resume.",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "apply for",
+    "phonetic": "/əˈplaɪ fɔːr/",
+    "meaning": "申请",
+    "example": "I'd like to apply for this position.",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "interview",
+    "phonetic": "/ˈɪntərvjuː/",
+    "meaning": "面试",
+    "example": "When is the interview?",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "strength",
+    "phonetic": "/streŋθ/",
+    "meaning": "优势",
+    "example": "What are your strengths?",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "weakness",
+    "phonetic": "/ˈwiːknəs/",
+    "meaning": "弱点",
+    "example": "What's your biggest weakness?",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "meaning": "经验",
+    "example": "I have 5 years of experience.",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "qualified",
+    "phonetic": "/ˈkwɑːlɪfaɪd/",
+    "meaning": "有资格的",
+    "example": "I'm qualified for this role.",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "meaning": "薪资",
+    "example": "What's the salary range?",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "meaning": "福利",
+    "example": "What benefits do you offer?",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "hire",
+    "phonetic": "/ˈhaɪər/",
+    "meaning": "雇用",
+    "example": "We'd like to hire you.",
+    "scene": "求职面试",
+    "week": 8
+  },
+  {
+    "word": "Speaking",
+    "phonetic": "/ˈspiːkɪŋ/",
+    "meaning": "我就是（电话用语）",
+    "example": "May I speak to John? - Speaking.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "hold on",
+    "phonetic": "/hoʊld ɑːn/",
+    "meaning": "稍等",
+    "example": "Hold on, please.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "put through",
+    "phonetic": "/pʊt θruː/",
+    "meaning": "转接",
+    "example": "I'll put you through.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "leave a message",
+    "phonetic": "/liːv ə ˈmesɪdʒ/",
+    "meaning": "留言",
+    "example": "Would you like to leave a message?",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "call back",
+    "phonetic": "/kɔːl bæk/",
+    "meaning": "回电",
+    "example": "Can I call you back?",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "hang up",
+    "phonetic": "/hæŋ ʌp/",
+    "meaning": "挂断",
+    "example": "Don't hang up!",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "wrong number",
+    "phonetic": "/rɔːŋ ˈnʌmbər/",
+    "meaning": "打错电话了",
+    "example": "You've got the wrong number.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "break up",
+    "phonetic": "/breɪk ʌp/",
+    "meaning": "信号断断续续",
+    "example": "You're breaking up.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "speak up",
+    "phonetic": "/spiːk ʌp/",
+    "meaning": "大声点",
+    "example": "Could you speak up?",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "get cut off",
+    "phonetic": "/ɡet kʌt ɔːf/",
+    "meaning": "断线",
+    "example": "Sorry, we got cut off.",
+    "scene": "电话沟通",
+    "week": 9
+  },
+  {
+    "word": "hang out",
+    "phonetic": "/hæŋ aʊt/",
+    "meaning": "出去玩",
+    "example": "Wanna hang out this weekend?",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "grab a drink",
+    "phonetic": "/ɡræb ə drɪŋk/",
+    "meaning": "喝一杯",
+    "example": "Let's grab a drink after work.",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "It's my treat",
+    "phonetic": "/ɪts maɪ triːt/",
+    "meaning": "我请客",
+    "example": "Let me pay. It's my treat!",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "split the bill",
+    "phonetic": "/splɪt ðə bɪl/",
+    "meaning": "AA制",
+    "example": "Let's split the bill.",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "rain check",
+    "phonetic": "/reɪn tʃek/",
+    "meaning": "改天再约",
+    "example": "Can I take a rain check?",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "count me in",
+    "phonetic": "/kaʊnt mi ɪn/",
+    "meaning": "算我一个",
+    "example": "Count me in!",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "I'll pass",
+    "phonetic": "/aɪl pæs/",
+    "meaning": "我就不参加了",
+    "example": "Want to go karaoke? - I'll pass this time.",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "RSVP",
+    "phonetic": "/ˌɑːr es viː ˈpiː/",
+    "meaning": "请回复",
+    "example": "Please RSVP by Friday.",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "show up",
+    "phonetic": "/ʃoʊ ʌp/",
+    "meaning": "出现/到场",
+    "example": "Thanks for showing up!",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "no-show",
+    "phonetic": "/noʊ ʃoʊ/",
+    "meaning": "放鸽子",
+    "example": "He was a no-show again.",
+    "scene": "社交与邀约",
+    "week": 10
+  },
+  {
+    "word": "emergency",
+    "phonetic": "/ɪˈmɜːrdʒənsi/",
+    "meaning": "紧急情况",
+    "example": "This is an emergency!",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "Help!",
+    "phonetic": "/help/",
+    "meaning": "救命！",
+    "example": "Help! Call 911!",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "ambulance",
+    "phonetic": "/ˈæmbjələns/",
+    "meaning": "救护车",
+    "example": "Call an ambulance!",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "fire department",
+    "phonetic": "/faɪər dɪˈpɑːrtmənt/",
+    "meaning": "消防队",
+    "example": "Contact the fire department.",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "police",
+    "phonetic": "/pəˈliːs/",
+    "meaning": "警察",
+    "example": "I need to call the police.",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "injured",
+    "phonetic": "/ˈɪndʒərd/",
+    "meaning": "受伤的",
+    "example": "Someone is injured.",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "unconscious",
+    "phonetic": "/ʌnˈkɑːnʃəs/",
+    "meaning": "失去意识",
+    "example": "He's unconscious.",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "stolen",
+    "phonetic": "/ˈstoʊlən/",
+    "meaning": "被偷的",
+    "example": "My wallet was stolen.",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "lost",
+    "phonetic": "/lɔːst/",
+    "meaning": "丢失/迷路",
+    "example": "I'm lost. Can you help me?",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "embassy",
+    "phonetic": "/ˈembəsi/",
+    "meaning": "大使馆",
+    "example": "Where is the Chinese embassy?",
+    "scene": "紧急情况",
+    "week": 11
+  },
+  {
+    "word": "I think",
+    "phonetic": "/aɪ θɪŋk/",
+    "meaning": "我认为",
+    "example": "I think you're right.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "In my opinion",
+    "phonetic": "/ɪn maɪ əˈpɪnjən/",
+    "meaning": "在我看来",
+    "example": "In my opinion, it's too expensive.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "I agree",
+    "phonetic": "/aɪ əˈɡriː/",
+    "meaning": "我同意",
+    "example": "I totally agree with you.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "I disagree",
+    "phonetic": "/aɪ ˌdɪsəˈɡriː/",
+    "meaning": "我不同意",
+    "example": "I disagree. Here's why...",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "That makes sense",
+    "phonetic": "/ðæt meɪks sens/",
+    "meaning": "有道理",
+    "example": "That makes sense to me.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "I'm not sure",
+    "phonetic": "/aɪm nɑːt ʃʊr/",
+    "meaning": "我不确定",
+    "example": "I'm not sure about that.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "frustrated",
+    "phonetic": "/ˈfrʌstreɪtɪd/",
+    "meaning": "沮丧的",
+    "example": "I'm so frustrated right now.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "excited",
+    "phonetic": "/ɪkˈsaɪtɪd/",
+    "meaning": "兴奋的",
+    "example": "I'm excited about the trip!",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "disappointed",
+    "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+    "meaning": "失望的",
+    "example": "I'm a bit disappointed.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  },
+  {
+    "word": "relieved",
+    "phonetic": "/rɪˈliːvd/",
+    "meaning": "松了口气",
+    "example": "I'm so relieved it's over.",
+    "scene": "表达观点与情绪",
+    "week": 12
+  }
+]
